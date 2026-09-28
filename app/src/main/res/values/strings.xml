@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">LensIQ AI</string>
+
+    <!-- Navigation -->
+    <string name="tab_camera">Camera</string>
+    <string name="tab_gallery">Gallery</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Camera -->
+    <string name="capture_photo">Capture photo</string>
+    <string name="scanning">Scanning…</string>
+    <string name="camera_permission_rationale">LensIQ needs the camera to understand and describe what it sees.</string>
+    <string name="grant_permission">Grant camera access</string>
+
+    <!-- Accessibility -->
+    <string name="audio_descriptions">Audio descriptions</string>
+    <string name="audio_descriptions_on">Audio descriptions on</string>
+    <string name="audio_descriptions_off">Audio descriptions off</string>
+
+    <!-- Settings -->
+    <string name="settings_ai">AI features</string>
+    <string name="settings_haptics">Haptic feedback</string>
+    <string name="settings_accessibility">Accessibility</string>
+
+    <!-- Gallery -->
+    <string name="search_photos_hint">Search: dogs, sunset, cooking…</string>
+    <string name="no_photos">No photos yet. Tap the shutter to start.</string>
+</resources>
